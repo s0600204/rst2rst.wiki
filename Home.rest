@@ -1,0 +1,31 @@
+#######
+rst2rst
+#######
+
+
+***
+FAQ
+***
+
+Do you intend to take over the maintenance of the ``rst2rst`` project?
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+No.
+
+I needed a way to convert *into* reStructuredText format, and as I was already using ``docutils`` to read *from* an rst-formatted file it made sense to use it the other way as well. Hence my efforts to get this working.
+
+That said: I will consider any and all Pull Requests I get - **but** I'll do so in my own time and discretion. No promises.
+
+
+Wouldn't this be better merged with the main ``docutils`` project?
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+Yes. Yes it probably would. Something to propose to them at a later date, when we're more feature complete.
+
+
+I need to run ``rst2rst`` under ``python 2.7`` (or ``python <= 3.4``)...
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+Well, firstly: all ``python2`` versions (and ``python3`` versions prior to ``3.7``) are considered deprecated and are no longer supported by the folks behind ``python``. So it would be better in the long run to update your project to (at least) ``python 3.7`` as soon as you can.
+
+It is possible that ``rst2rst`` *might* run under ``python 2.7`` (or ``python <= 3.4``) - it's just that the tests (included in this repository) won't. And as those versions are unsupported by the ``python`` development team, it seemed a good cut off point.
